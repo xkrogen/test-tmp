@@ -10,4 +10,8 @@ public final class Greeting {
   public static String goodbye(String name) {
     return "Goodbye, " + name + "!";
   }
+
+  public static String shout(String name) {
+    return hello(name).toUpperCase();
+  }
 }
